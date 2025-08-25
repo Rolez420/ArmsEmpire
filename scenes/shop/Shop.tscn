@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/shop/Shop.gd" id="1"]
+[node name="Shop" type="Control"]
+script = ExtResource("1")
+[node name="BuyStarter" type="Button" parent="."]
+text = "Buy Starter (100 BC)"

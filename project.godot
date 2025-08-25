@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="ArmsEmpire"
+run/main_scene="res://scenes/Main.tscn"
+[autoload]
+Game="*res://autoload/Game.gd"
+[rendering]
+renderer/rendering_method="mobile"

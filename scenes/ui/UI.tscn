@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/ui/UI.gd" id="1"]
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1")
+[node name="TopBar" type="HBoxContainer" parent="."]
+[node name="USDLabel" type="Label" parent="TopBar"]; text = "$5000"
+[node name="BCLabel" type="Label" parent="TopBar"];  text = "BC 100"
+[node name="NavBar" type="HBoxContainer" parent="."]
+[node name="FactoryBtn" type="Button" parent="NavBar"];  text = "Factory"
+[node name="StorageBtn" type="Button" parent="NavBar"];  text = "Storage"
+[node name="ContractsBtn" type="Button" parent="NavBar"]; text = "Contracts"
+[node name="RnDBtn" type="Button" parent="NavBar"];      text = "R&D"
+[node name="RankingBtn" type="Button" parent="NavBar"];  text = "Ranking"
+[node name="CasesBtn" type="Button" parent="NavBar"];    text = "Cases"
+[node name="WheelBtn" type="Button" parent="NavBar"];    text = "Wheel"
+[node name="ViewportRoot" type="Node" parent="."]

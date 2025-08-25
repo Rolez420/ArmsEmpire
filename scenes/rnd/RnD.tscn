@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/rnd/RnD.gd" id="1"]
+[node name="RnD" type="Control"]
+script = ExtResource("1")
+[node name="UnlockRiflesBtn" type="Button" parent="."]
+text = "Unlock Rifles ($50k)"
